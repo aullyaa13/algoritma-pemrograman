@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 5</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">Dokumentasi Tugas</div>
+
+    <div class="menu">
+        <a href="../index.html">Beranda</a>
+        <a href="tugas1.html">Tugas 1</a>
+        <a href="tugas2.html">Tugas 2</a>
+        <a href="tugas3.html">Tugas 3</a>
+        <a href="tugas4.html">Tugas 4</a>
+        <a href="tugas5.html">Tugas 5</a>
+        <a href="tugas6.html">Tugas 6</a>
+    </div>
+</nav>
+
+<div class="content">
+
+    <h1>Program dengan Struktur Perulangan for, While, Do-While dan Nested Loop.</h1>
+    <p>Program ini merupakan aplikasi sederhana Inventaris Perpustakaan yang digunakan untuk menyimpan, menampilkan, dan mencari data buku. 
+        Program menggunakan perulangan do-while (disimulasikan dengan while True) untuk menampilkan menu secara berulang 
+        sampai pengguna memilih keluar. Perulangan for digunakan untuk menampilkan daftar buku dalam bentuk tabel, 
+        sedangkan nested loop (perulangan bersarang) digunakan saat mencetak header dan isi data buku. Untuk fitur pencarian buku, 
+        program menggunakan perulangan while yang memeriksa setiap judul buku hingga buku yang dicari ditemukan atau data habis diperiksa. 
+        Data buku disimpan dalam dua list, yaitu judul_buku dan pengarang_buku.
+    </p>
+
+
+    <div class="code-box">
+
+    <div class="code-header">
+        <span class="dot"></span>
+        inventaris_perpus.py
+    </div>
+    <pre><code>
+judul_buku = []
+pengarang_buku = []
+
+while True: 
+    print("\n=== INVENTARIS PERPUSTAKAAN ===")
+    print("1. Tambah Buku")
+    print("2. Lihat Daftar Buku")
+    print("3. Cari Buku")
+    print("4. Keluar")
+
+    pilihan = input("Pilih menu: ")
+
+    if pilihan == "1":
+        judul = input("Masukkan judul buku: ")
+        pengarang = input("Masukkan nama pengarang: ")
+
+        judul_buku.append(judul)
+        pengarang_buku.append(pengarang)
+
+        print("Buku berhasil ditambahkan!")
+
+    elif pilihan == "2":
+        if len(judul_buku) == 0:
+            print("Belum ada buku yang tersimpan.")
+        else:
+            print("\nDAFTAR BUKU")
+            print("-" * 80)
+
+            header = ["No", "Judul", "Pengarang"]
+            for i in range(len(header)):
+                print(f"{header[i]:<30}", end="")
+            print()
+
+            for i in range(len(judul_buku)):
+                data = [str(i + 1), judul_buku[i], pengarang_buku[i]]
+
+                for item in data:
+                    print(f"{item:<30}", end="")
+                print()
+
+    elif pilihan == "3":
+        if len(judul_buku) == 0:
+            print("Data buku masih kosong.")
+        else:
+            cari = input("Masukkan judul buku yang dicari: ")
+
+            ditemukan = False
+            i = 0
+
+            # While
+            while i < len(judul_buku):
+                if judul_buku[i].lower() == cari.lower():
+                    print("\nBuku ditemukan!")
+                    print("Judul     :", judul_buku[i])
+                    print("Pengarang :", pengarang_buku[i])
+                    ditemukan = True
+                    break
+                i += 1
+
+            if not ditemukan:
+                print("Buku tidak ditemukan.")
+
+    elif pilihan == "4":
+        print("Program selesai.")
+        break
+
+    else:
+        print("Pilihan tidak valid.")
+    </code></pre>
+</div>
+</div>
+<footer>
+    Auliya' Tazkiya Endar
+</footer>
+
+</body>
+</html>

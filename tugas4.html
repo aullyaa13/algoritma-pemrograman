@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 4</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">Dokumentasi Tugas</div>
+
+    <div class="menu">
+        <a href="../index.html">Beranda</a>
+        <a href="tugas1.html">Tugas 1</a>
+        <a href="tugas2.html">Tugas 2</a>
+        <a href="tugas3.html">Tugas 3</a>
+        <a href="tugas4.html">Tugas 4</a>
+        <a href="tugas5.html">Tugas 5</a>
+        <a href="tugas6.html">Tugas 6</a>
+    </div>
+</nav>
+
+<div class="content">
+
+    <h1>Program dengan Algoritma Sekuensial Berdasarkan Studi Kasus</h1>
+
+    <h3> Studi Kasus</h3>
+    <p>Membuat algoritma untuk menghitung total pembayaran hotel setelah menginap beberapa hari, 
+        dimana harga kamar per malam sebesar Rp. 500.000 lalu hotel memberikan diskon 20% dari harga kamar dan 
+        ada biaya layanan hotel sebesar Rp. 150.000.
+    </p>
+
+    <h3>Deklarasi</h3>
+nama_pelanggan : string
+<br>harga_kamar : 500.000
+<br>biaya_layanan : 150.000
+<br>diskon : 20%
+<br>lama_menginap : int
+<br>biaya_kamar : int
+<br>subtotal : int
+<br>total_bayar : int</br>
+
+    
+<p>
+<h3>Pseudocode</h3>
+Input nama_pelanggan
+<br>Input lama_menginap
+<br>
+<br>biaya_kamar = lama_menginap x 500000
+<br>diskon = biaya_kamar x 20 / 100
+<br>subtotal = biaya_kamar - diskon
+<br>
+<br>biaya_layanan = 150000
+<br>
+<br>total_bayar = subtotal + biaya_layanan
+<br>
+<br>Tampilkan nama_pelanggan
+<br>Tampilkan biaya_kamar
+<br>Tampilkan diskon
+<br>Tampilkan biaya_layanan
+<br>Tampilkan total_bayar
+
+<br>Selesai</br>
+</p>
+<h3>Flowchart</h3>
+<img src="../assets/tugas4.png">
+
+<h3>Code</h3>
+<div class="code-box">
+
+    <div class="code-header">
+        <span class="dot"></span>
+        biaya_hotel.py
+    </div>
+<pre><code>
+    Program Menghitung Pembayaran Hotel
+nama_pelanggan = input("Masukkan nama pelanggan : ")
+lama_menginap = int(input("Masukkan lama menginap : "))
+
+biaya_kamar = lama_menginap * 500000
+diskon = biaya_kamar * 20 // 100
+subtotal = biaya_kamar - diskon
+
+biaya_layanan = 150000
+total_bayar = subtotal + biaya_layanan
+
+print("\n===== RINCIAN PEMBAYARAN HOTEL =====")
+print("Nama Pelanggan   :", nama_pelanggan)
+print("Biaya Kamar      : Rp", biaya_kamar)
+print("Diskon 20%       : Rp", diskon)
+print("Biaya Layanan    : Rp", biaya_layanan)
+print("Total Bayar      : Rp", total_bayar)
+</code></pre>
+
+</div>
+</div>
+<footer>
+    Auliya' Tazkiya Endar
+</footer>
+
+</body>
+</html>
